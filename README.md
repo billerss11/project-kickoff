@@ -14,13 +14,13 @@ Folders and additional records depend on the work. The skill supports RFQs, supp
 
 ## Install
 
-Clone this repository as `project-kickoff` under your Codex skills directory. With the default location:
+Open PowerShell in the skills directory your agent scans. Clone the repository into a new folder.
 
 ```powershell
-git clone https://github.com/billerss11/project-kickoff.git "$HOME/.codex/skills/project-kickoff"
+git clone https://github.com/billerss11/project-kickoff.git project-kickoff
 ```
 
-If you configured `CODEX_HOME`, use its `skills` subdirectory instead. Use a fresh destination; do not overwrite an existing skill. Start a new Codex session if the skill is not yet listed.
+Keep the complete folder together. Start a new session if the skill is not yet listed.
 
 ## Use
 
@@ -37,7 +37,7 @@ Generated project files belong in your project directory, not in this skill repo
 
 ## Maintain with Git
 
-The installed directory is an ordinary Git checkout. Review and commit intentional edits there, then push them to your repository. To retrieve remote changes when your local work is clean:
+The installed directory is an ordinary Git checkout. Review and commit intentional edits there, then push them to your repository. From the installed `project-kickoff` checkout, retrieve remote changes when your local work is clean.
 
 ```text
 git pull --ff-only
